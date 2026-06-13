@@ -1,0 +1,12 @@
+# NetWatch - Host Configuration File
+# Format: FriendlyName,IPorHostname
+# Lines starting with # are ignored
+
+# Public DNS servers (good for testing — always reachable)
+Google-DNS,8.8.8.8
+Cloudflare-DNS,1.1.1.1
+
+# Simulate store screens (replace with real IPs on a network)
+Bheki's-WIFI,192.168.8.101
+Store-02-Screen,192.168.1.11
+Store-03-Screen,192.168.1.12
