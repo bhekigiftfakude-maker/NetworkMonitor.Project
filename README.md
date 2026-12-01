@@ -1,10 +1,10 @@
-# NetWatch — Network Host Monitor
+# Network Monitoring Software
 
 A lightweight network monitoring tool written in C++ that pings a list of hosts on a schedule, detects when they go offline, and logs all incidents with timestamps.
 
 ## Why I built this
 
-Built as a practical project to mirror real-world IT support work — specifically the kind of system monitoring done in digital signage and infrastructure support roles. The goal was to understand what "is this device online?" looks like at a code level.
+Built as a practical learning project to mirror real world IT support work. The goal was to understand what "is this device online?" looks like at a code level.
 
 ## What it does
 
